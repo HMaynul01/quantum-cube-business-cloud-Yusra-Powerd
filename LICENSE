@@ -1,21 +1,61 @@
-MIT License
+QCBC-AG SOFTWARE LICENSE (NON-COMMERCIAL, NO DERIVATIVES)
+Version 1.0
 
-Copyright (c) 2025 HMaynul01
+License ID: LicenseRef-QCBC-AG-NC-ND-1.0
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright (c) 2025
+MOHAMMAD MAYNUL HASAN MOHAMMAD
+Contact: qgbc.ag@gmail.com
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+All rights reserved.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. GRANT OF PERMISSION
+
+Subject to full compliance with this License, the Licensor grants you a limited, non-exclusive, non-transferable, revocable license to:
+
+1.1 View and study the source code of this software.
+1.2 Run the software for your own personal, non-commercial use only.
+
+No other rights are granted.
+
+2. PROHIBITED USES
+
+You are NOT allowed to:
+
+2.1 Use this software, or any part of it, for any commercial purpose.
+2.2 Sell, rent, lease, sublicense, or otherwise monetize this software.
+2.3 Use this software to provide any paid or revenue-generating service or product, including “software as a service” (SaaS) or similar.
+2.4 Modify, adapt, translate, reverse engineer, decompile, disassemble, or create derivative works based on this software.
+2.5 Redistribute, publish, host, mirror, or share copies of this software, modified or unmodified, in any form.
+2.6 Remove or alter any copyright, license, or attribution notices contained in the software.
+
+Any use not expressly permitted by this License is prohibited.
+
+3. OWNERSHIP AND CONTRIBUTORS
+
+3.1 The software, including all copies, is owned by MOHAMMAD MAYNUL HASAN MOHAMMAD (“Licensor”) and, where applicable, by its contributors.
+3.2 Contributors keep ownership of their own contributions but, by submitting a contribution to this project, each contributor grants the Licensor a perpetual, worldwide, irrevocable, royalty-free license to use, modify, and incorporate that contribution into the software and into any commercial versions or services offered by the Licensor.
+3.3 Contributors do NOT obtain any right to distribute the software, sublicense it, or grant licenses to third parties beyond what this License already permits.
+
+4. NO WARRANTY
+
+This software is provided “as is”, without any warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+In no event shall the Licensor or any contributor be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the software or the use or other dealings in the software.
+
+5. TERMINATION
+
+5.1 Any violation of this License automatically and immediately terminates your rights under it.
+5.2 Upon termination, you must stop using the software and destroy all copies in your possession or control.
+5.3 The Licensor may grant you a new license only by explicit written permission.
+
+6. COMMERCIAL LICENSING
+
+If you wish to use this software for any commercial purpose, you must obtain a separate written commercial license from:
+
+    MOHAMMAD MAYNUL HASAN MOHAMMAD
+    Email: qgbc.ag@gmail.com
+
+7. GOVERNING LAW
+
+This License shall be governed by and interpreted in accordance with the laws of the jurisdiction chosen by the Licensor, unless otherwise required by applicable law.
